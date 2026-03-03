@@ -1,0 +1,5 @@
+C:/Users/ava_gauss/Documents/Test_Project_Hmngbrd/build/Desktop_Qt_6_8_0_MinGW_64_bit-Debug/CMakeFiles/Test_Project_Hmngbrd.dir
+C:/Users/ava_gauss/Documents/Test_Project_Hmngbrd/build/Desktop_Qt_6_8_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/ava_gauss/Documents/Test_Project_Hmngbrd/build/Desktop_Qt_6_8_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/ava_gauss/Documents/Test_Project_Hmngbrd/build/Desktop_Qt_6_8_0_MinGW_64_bit-Debug/CMakeFiles/Test_Project_Hmngbrd_autogen_timestamp_deps.dir
+C:/Users/ava_gauss/Documents/Test_Project_Hmngbrd/build/Desktop_Qt_6_8_0_MinGW_64_bit-Debug/CMakeFiles/Test_Project_Hmngbrd_autogen.dir
